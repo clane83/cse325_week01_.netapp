@@ -1,0 +1,31 @@
+@ContosoPizza_HostAddress = http://localhost:5164
+
+# GET {{ContosoPizza_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###
+GET http://localhost:5164/pizza
+Accpet: application/json
+
+###
+POST http://localhost:5164/pizza
+Content-Type: application/json
+
+{
+  "name": "Pepperoni",
+  "isGlutenFree": false
+}
+
+###
+PUT http://localhost:5164/pizza/3
+Content-Type: application/json
+
+{
+  "id": 3,
+  "name": "Meat",
+  "isGlutenFree": false
+}
+
+###
+DELETE http://localhost:5164/pizza/3
+Content-Type: application/json

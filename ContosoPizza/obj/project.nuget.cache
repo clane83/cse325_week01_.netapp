@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "f7DUaYgsznQ=",
+  "success": true,
+  "projectFilePath": "/Users/notouchy/Library/Mobile Documents/com~apple~CloudDocs/School/college/CSE325/week01/ContosoPizza/ContosoPizza.csproj",
+  "expectedPackageFiles": [
+    "/Users/notouchy/.nuget/packages/microsoft.aspnetcore.openapi/10.0.7/microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "/Users/notouchy/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
